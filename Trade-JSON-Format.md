@@ -68,6 +68,7 @@ All trade types have these optional parameters:
 
 ### Sell Map
 ID: `numismatic-overhaul:sell_map`
+
 Sells a map to a structure
 
 **Parameters:**
@@ -90,6 +91,7 @@ Sells a map to a structure
 
 ### Sell ItemStack
 ID: `numismatic-overhaul:sell_stack`
+
 Sells the given stack for the given price
 
 **Parameters:**
@@ -115,6 +117,7 @@ Sells the given stack for the given price
 
 ### Sell Single Enchantment
 ID: `numismatic-overhaul:sell_single_enchantment`
+
 Sells a random enchantment, prices are calculated
 
 **No Parameters**
@@ -132,6 +135,7 @@ Sells a random enchantment, prices are calculated
 
 ### Sell Enchanted Item
 ID: `numismatic-overhaul:enchant_item`
+
 Sells an item enchanted at the given level, prices are calculated based on the enchantments that were generated
 
 **Parameters:**
@@ -158,6 +162,7 @@ Sells an item enchanted at the given level, prices are calculated based on the e
 
 ### Process Item
 ID: `numismatic-overhaul:process_item`
+
 Sells an item for another item and some money
 
 **Parameters:**
@@ -186,6 +191,7 @@ Sells an item for another item and some money
 
 ### Sell Dyed Armor
 ID: `numismatic-overhaul:sell_dyed_armor`
+
 Sells a piece of randomly dyed piece of leather armor
 
 **Parameters:**
