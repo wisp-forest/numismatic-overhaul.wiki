@@ -83,7 +83,7 @@ Sells a map to a structure
   "type": "numismatic-overhaul:sell_map",
   "structure": "minecraft:endcity",
   "price": 5,
-  "villagerExperience": 20
+  "villager_experience": 20
 }
 ```
 
@@ -109,7 +109,7 @@ Sells the given stack for the given price
     "count": 2
   },
   "price": 65,
-  "maxUses": 2
+  "max_uses": 2
 }
 ```
 
