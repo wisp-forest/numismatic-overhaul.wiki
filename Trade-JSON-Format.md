@@ -102,7 +102,7 @@ Sells the given stack for the given price
 
 `price`: Price in bronze coins **int**
 
-`sell`: An ItemStack definition of what to sell **ItemStack definition**
+`sell`: The Item to sell **ItemStack definition**
 
 **Example:**
 ```
