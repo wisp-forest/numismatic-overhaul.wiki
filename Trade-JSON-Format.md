@@ -56,7 +56,7 @@ Each trade definition file needs two elements in the root object:
 ```
 
 # Trade Types
-All trade types have the optional parameters:
+All trade types have these optional parameters:
 
 `price_multiplier`: the multiplier to apply when a player has negative gossip **float** *default: 0.05*
 
