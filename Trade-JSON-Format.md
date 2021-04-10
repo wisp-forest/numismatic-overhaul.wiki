@@ -73,9 +73,9 @@ Sells a map to a structure
 
 **Parameters:**
 
-`price`: price in bronze coins *int*
+`price`: price in bronze coins **int**
 
-`structure`: the structure id, you can find these out using `/locate` *string*
+`structure`: the structure id, you can find these out using `/locate` **string**
 
 **Example:**
 ```
