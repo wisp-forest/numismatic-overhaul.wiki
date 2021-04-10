@@ -1,11 +1,18 @@
+# Basic Information
+
 All trade definition files belong in `data/numismatic-overhaul/villager_trades`
 
 **Currently there can only be one file per profession**
 
-******
+### How trades are picked
+The first trade in a given level is always guaranteed to be the first trade in that level's array. The second trade is picked at random from the remaining ones.
 
-### Basic File Format
-Each trade definition file needs two keys in the root object: 
+At least that's my current understanding
+
+***
+
+### File Format
+Each trade definition file needs two elements in the root object: 
 
 `profession`: The profession the following trades are for, without namespace (eg. `"profession": "farmer"`)
 
@@ -17,16 +24,23 @@ Each trade definition file needs two keys in the root object:
   "profession": "farmer"
   "trades":{
     "novice": [
-      ..trades..
+      {
+        "type": ...
+        ..options...
+      },
+      {
+        "type": ...
+        ..options...
+      }
     ]
   }
 }
 ```
 
 ### ItemStack format
-`id`: The item id
+`id`: The item id  
 
-`count`: The item count *optional*
+`count`: The item count *optional*  
 
 `tag`: An NBT tag *optional*
 
@@ -40,6 +54,18 @@ Each trade definition file needs two keys in the root object:
   }
 }
 ```
+
+# Trade Types
+
+### Sell Map
+ID: `numismatic-overhaul:sell_map`
+Sells a map to a structure
+
+**Options:**
+
+`price`: price in bronze coins *int*
+
+`structure`: the structure id, you can find these out using `/locate` *string*
 
 
 
