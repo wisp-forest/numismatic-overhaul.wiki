@@ -140,7 +140,7 @@ Sells an item enchanted at the given level, prices are calculated based on the e
 
 `allow_treasure`: Whether to allow treasure enchantments *optional boolean*
 
-`item`: The item to enchant, defaults to book *optinal ItemStack definition*
+`item`: The item to enchant, defaults to book *optional ItemStack definition*
 
 **Example:**
 ```
