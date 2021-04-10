@@ -137,7 +137,9 @@ Sells an item enchanted at the given level, prices are calculated based on the e
 **Parameters:**
 
 `level`: The level to enchant with, can probably be higher than 30 *int*
+
 `allow_treasure`: Whether to allow treasure enchantments *optional boolean*
+
 `item`: The item to enchant, defaults to book *optinal ItemStack definition*
 
 **Example:**
@@ -160,7 +162,9 @@ Sells an item for another item and some money
 
 **Parameters:**
 `sell`: The item to sell *ItemStack definition*
+
 `buy`: The item to process *ItemStack definition*
+
 `price`: The price in bronze coins *int*
 
 **Example:**
@@ -185,6 +189,7 @@ Sells a piece of randomly dyed piece of leather armor
 
 **Parameters:**
 `item`: The id of the item do dye *string*
+
 `price`: The price in bronze coins *int*
 
 **Example:**
@@ -205,7 +210,9 @@ Sells an item that can have a potion effect applied(eg potions, tipped arrows) w
 
 **Parameters:**
 `container_item`: The item to apply the potion effect to *ItemStack definition*
+
 `buy_item`: The item to buy *ItemStack definition*
+
 `price`: The price int bronze coins *int*
 
 **Example:**
