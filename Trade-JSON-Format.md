@@ -62,11 +62,11 @@ Each trade definition file needs two elements in the root object:
 # Trade Types
 All trade types have these optional parameters:
 
-`price_multiplier`: the multiplier to apply when a player has gossip **float** *default: 0.05*
+`price_multiplier`: The multiplier to apply when a player has gossip **float** *default: 0.05*
 
-`max_uses`: the max uses of this trade before restocking **int** *default: 12*
+`max_uses`: The max uses of this trade before restocking **int** *default: 12*
 
-`villager_experience`: the experience awarded to the villager when using this trade **int** *default: 5*
+`villager_experience`: The experience awarded to the villager when using this trade **int** *default: 5*
 
 ***
 
@@ -77,9 +77,9 @@ Sells a map to a structure
 
 **Parameters:**
 
-`price`: price in bronze coins **int**
+`price`: Price in bronze coins **int**
 
-`structure`: the structure id, you can find these out using `/locate` **string**
+`structure`: The structure id, you can find these out using `/locate` **string**
 
 **Example:**
 ```
@@ -100,7 +100,7 @@ Sells the given stack for the given price
 
 **Parameters:**
 
-`price`: price in bronze coins **int**
+`price`: Price in bronze coins **int**
 
 `sell`: An ItemStack definition of what to sell **ItemStack definition**
 
