@@ -56,12 +56,19 @@ Each trade definition file needs two elements in the root object:
 ```
 
 # Trade Types
+All trade types have the optional parameters:
+
+`price_multiplier`: the multiplier to apply when a player has negative gossip
+
+`max_uses`: the max uses of this trade before restocking
+
+`villager_experience`: the experience awarded to the villager when using this trade
 
 ### Sell Map
 ID: `numismatic-overhaul:sell_map`
 Sells a map to a structure
 
-**Options:**
+**Parameters:**
 
 `price`: price in bronze coins *int*
 
