@@ -62,7 +62,7 @@ Each trade definition file needs two elements in the root object:
 # Trade Types
 All trade types have these optional parameters:
 
-`price_multiplier`: the multiplier to apply when a player has negative gossip **float** *default: 0.05*
+`price_multiplier`: the multiplier to apply when a player has gossip **float** *default: 0.05*
 
 `max_uses`: the max uses of this trade before restocking **int** *default: 12*
 
