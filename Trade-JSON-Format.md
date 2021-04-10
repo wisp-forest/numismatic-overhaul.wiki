@@ -9,6 +9,9 @@ The first trade in a given level is always guaranteed to be the first trade in t
 
 At least that's my current understanding
 
+### Wandering Trader
+The Wandering Trader has `wandering_trader` as profession id and requires trades for `novice` and `apprentice` levels, otherwise they will not load
+
 ***
 
 ### File Format
@@ -32,6 +35,7 @@ Each trade definition file needs two elements in the root object:
         "type": ...
         ..options...
       }
+      ...
     ]
   }
 }
