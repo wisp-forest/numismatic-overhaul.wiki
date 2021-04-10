@@ -58,11 +58,13 @@ Each trade definition file needs two elements in the root object:
 # Trade Types
 All trade types have the optional parameters:
 
-`price_multiplier`: the multiplier to apply when a player has negative gossip
+`price_multiplier`: the multiplier to apply when a player has negative gossip **float** *default: 0.05*
 
-`max_uses`: the max uses of this trade before restocking
+`max_uses`: the max uses of this trade before restocking **int** *default: 12*
 
-`villager_experience`: the experience awarded to the villager when using this trade
+`villager_experience`: the experience awarded to the villager when using this trade **int** *default: 5*
+
+***
 
 ### Sell Map
 ID: `numismatic-overhaul:sell_map`
@@ -74,6 +76,151 @@ Sells a map to a structure
 
 `structure`: the structure id, you can find these out using `/locate` *string*
 
+**Example:**
+```
+{
+  "type": "numismatic-overhaul:sell_map",
+  "structure": "minecraft:endcity",
+  "price": 5,
+  "villagerExperience": 20
+}
+```
+
+***
+
+### Sell ItemStack
+ID: `numismatic-overhaul:sell_stack`
+Sells the given stack for the given price
+
+**Parameters:**
+
+`price`: price in bronze coins *int*
+
+`sell`: An ItemStack definition of what to sell *ItemStack definition*
+
+**Example:**
+```
+{
+  "type": "numismatic-overhaul:sell_stack",
+  "sell": {
+    "item": "minecraft:cookie",
+    "count": 2
+  },
+  "price": 65,
+  "maxUses": 2
+}
+```
+
+***
+
+### Sell Single Enchantment
+ID: `numismatic-overhaul:sell_single_enchantment`
+Sells a random enchantment, prices are calculated
+
+**No Parameters**
+
+**Example:**
+```
+{
+  "type": "numismatic-overhaul:sell_single_enchantment",
+  "price_multiplier": 0.75
+}
+```
 
 
+***
 
+### Sell Enchanted Item
+ID: `numismatic-overhaul:enchant_item`
+Sells an item enchanted at the given level, prices are calculated based on the enchantments that were generated
+
+**Parameters:**
+
+`level`: The level to enchant with, can probably be higher than 30 *int*
+`allow_treasure`: Whether to allow treasure enchantments *optional boolean*
+`item`: The item to enchant, defaults to book *optinal ItemStack definition*
+
+**Example:**
+```
+{
+  "type": "numismatic-overhaul:enchant_item",
+  "level": 30,
+  "allow_treasure": true,
+  "item": {
+    "item": "minecraft:diamond_sword"
+  }
+}
+```
+
+***
+
+### Process Item
+ID: `numismatic-overhaul:process_item`
+Sells an item for another item and some money
+
+**Parameters:**
+`sell`: The item to sell *ItemStack definition*
+`buy`: The item to process *ItemStack definition*
+`price`: The price in bronze coins *int*
+
+**Example:**
+```
+{
+  "type": "numismatic-overhaul:process_item",
+  "sell": {
+    "item": "minecraft:diamond"
+  },
+  "buy": {
+    "item": "minecraft:emerald"
+  },
+  "price": 2000
+}
+```
+
+***
+
+### Sell Dyed Armor
+ID: `numismatic-overhaul:sell_dyed_armor`
+Sells a piece of randomly dyed piece of leather armor
+
+**Parameters:**
+`item`: The id of the item do dye *string*
+`price`: The price in bronze coins *int*
+
+**Example:**
+```
+{
+  "type": "numismatic-overhaul:sell_dyed_armor",
+  "item": "minecraft:leather_boots",
+  "price": 200730
+}
+```
+
+*** 
+
+### Sell Potion Container Item
+ID: `numismatic-overhaul:sell_potion_container`
+
+Sells an item that can have a potion effect applied(eg potions, tipped arrows) with a random potion effect
+
+**Parameters:**
+`container_item`: The item to apply the potion effect to *ItemStack definition*
+`buy_item`: The item to buy *ItemStack definition*
+`price`: The price int bronze coins *int*
+
+**Example:**
+```
+{
+  "type": "numismatic-overhaul:sell_potion_container",
+  "container_item": {
+    "item": "minecraft:potion"
+  },
+  "buy_item": {
+    "item": "minecraft:potion",
+    "tag": {
+      "Potion": "minecraft:water"
+    }
+  },
+  "price": 76
+}
+```
