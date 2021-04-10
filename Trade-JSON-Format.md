@@ -6,9 +6,8 @@ All trade definition files belong in `data/numismatic-overhaul/villager_trades`
 
 ### Basic File Format
 Each trade definition file needs two keys in the root object: 
-`profession`: The profession the following trades are for, without namespace (eg. `"profession": "farmer"`)
 
-and
+`profession`: The profession the following trades are for, without namespace (eg. `"profession": "farmer"`)
 
 `trades`: The trades for this profession, wrapped in JsonArrays prefixed by the level they're for
 
@@ -24,7 +23,23 @@ and
 }
 ```
 
+### ItemStack format
+`id`: The item id
 
+`count`: The item count *optional*
+
+`tag`: An NBT tag *optional*
+
+**Example:**
+```
+{
+  "id": "minecraft:diamond_pickaxe",
+  "count": 1
+  "tag": {
+    "Damage": 75
+  }
+}
+```
 
 
 
