@@ -222,7 +222,7 @@ Sells an item that can have a potion effect applied(eg potions, tipped arrows) w
 
 `buy_item`: The item to buy *ItemStack definition*
 
-`price`: The price int bronze coins *int*
+`price`: The price in bronze coins *int*
 
 **Example:**
 ```
