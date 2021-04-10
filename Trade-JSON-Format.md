@@ -42,11 +42,11 @@ Each trade definition file needs two elements in the root object:
 ```
 
 ### ItemStack format
-`id`: The item id  
+`id`: The item id **string**
 
-`count`: The item count *optional*  
+`count`: The item count **int** *optional*  
 
-`tag`: An NBT tag *optional*
+`tag`: An NBT tag **JsonObject** *optional*
 
 **Example:**
 ```
