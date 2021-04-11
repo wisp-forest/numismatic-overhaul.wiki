@@ -5,9 +5,11 @@ All trade definition files belong in `data/numismatic-overhaul/villager_trades`
 **Currently there can only be one file per profession**
 
 ### How trades are picked
-The first trade in a given level is always guaranteed to be the first trade in that level's array. The second trade is picked at random from the remaining ones.
+~~The first trade in a given level is always guaranteed to be the first trade in that level's array. The second trade is picked at random from the remaining ones.~~
 
-At least that's my current understanding
+~~At least that's my current understanding~~
+
+Nevermind, apparently all trades are picked at random and I just got fucking unlucky when testing this
 
 ### Wandering Trader
 The Wandering Trader has `wandering_trader` as profession id and requires trades for `novice` and `apprentice` levels, otherwise they will not load
