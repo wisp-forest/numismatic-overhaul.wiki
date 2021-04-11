@@ -72,6 +72,31 @@ All trade types have these optional parameters:
 
 ***
 
+### Buy Item
+ID: `numismatic-overhaul:buy_item`
+
+Buys the given item for the given price
+
+**Parameters:**
+
+`price`: Price in bronze coins **int**
+
+`buy`: The item to buy **ItemStack definition**
+
+**Example:**
+```
+{
+  "type": "numismatic-overhaul:buy_item",
+  "buy": {
+    "item": "minecraft:brown_wool",
+    "count": 6
+  },
+  "price": 74000
+}
+```
+
+***
+
 ### Sell Map
 ID: `numismatic-overhaul:sell_map`
 
