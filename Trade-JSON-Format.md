@@ -3,7 +3,7 @@
 All trade definition files belong in `data/numismatic-overhaul/villager_trades`
 
 ~~**Currently there can only be one file per profession**~~
-Multiple files are now supported, altho I would discourage having multiple per profession in a single mod for simplicity
+Multiple files are now supported, although I would discourage having multiple per profession in a single mod for the sake of simplicity
 
 ### How trades are picked
 ~~The first trade in a given level is always guaranteed to be the first trade in that level's array. The second trade is picked at random from the remaining ones.~~
