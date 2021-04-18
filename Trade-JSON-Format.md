@@ -147,6 +147,35 @@ Sells the given stack for the given price
 
 ***
 
+### Sell ItemStack in dimension
+ID: `numismatic-overhaul:dimension_sell_stack`
+
+Sells the given stack for the given price, but only if the villager is in the given dimension
+
+**Parameters:**
+
+`price`: Price in bronze coins **int**
+
+`sell`: The Item to sell **ItemStack definition**
+
+`dimension`: The target dimension **String**
+
+**Example:**
+```
+{
+  "type": "numismatic-overhaul:sell_stack",
+  "sell": {
+    "item": "minecraft:cookie",
+    "count": 2
+  },
+  "price": 65,
+  "max_uses": 2,
+  "dimension": "minecraft:the_end"
+}
+```
+
+***
+
 ### Sell Single Enchantment
 ID: `numismatic-overhaul:sell_single_enchantment`
 
