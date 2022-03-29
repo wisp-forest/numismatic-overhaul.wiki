@@ -163,7 +163,7 @@ Sells the given stack for the given price, but only if the villager is in the gi
 **Example:**
 ```
 {
-  "type": "numismatic-overhaul:sell_stack",
+  "type": "numismatic-overhaul:dimension_sell_stack",
   "sell": {
     "item": "minecraft:cookie",
     "count": 2
